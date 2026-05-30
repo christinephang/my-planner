@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg,#cfe5db,#f7fbff);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 520px;
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+  color: #516E82;
+}
+
+/* widgets */
+.widget {
+  background: #f1e885;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+/* months */
+.months {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+.months button {
+  padding: 7px;
+  border: none;
+  border-radius: 10px;
+  background: #ce8b82;
+  color: white;
+}
+
+/* calendar */
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-top: 15px;
+}
+
+.day {
+  border-radius: 10px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.day:hover {
+  transform: scale(1.05);
+}
+
+/* ring */
+.ring {
+  width: 34px;
+  height: 34px;
+  margin: auto;
+}
+
+/* tasks */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #ffffff;
+  border: 1px solid #eee;
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* input */
+input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 12px;
+  background: #4da3ff;
+  color: white;
+}
+
+/* Mobile Use */
+@media (max-width: 600px) {
+
+  .container {
+    width: 95%;
+    margin-top: 10px;
+    padding: 15px;
+  }
+
+  .months {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .calendar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
